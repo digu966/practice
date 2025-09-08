@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YourBrand | Silage Marketplace</title>
+
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Header */
+    .site-header {
+      background-color: #2a5d84;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+
+    .site-header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .main-nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    .main-nav ul li {
+      margin-left: 20px;
+    }
+
+    .main-nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: #f2f2f2;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+    }
+
+    /* Products Grid */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .product-card {
+      border: 1px solid #ccc;
+      padding: 15px;
+      text-align: center;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border-radius: 6px;
+    }
+
+    .product-card h3 {
+      margin-bottom: 5px;
+      font-size: 1.2rem;
+    }
+
+    .product-card p {
+      color: #007b00;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #2a5d84;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo">YourBrand</div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Buy & Sell Silage Products</h1>
+    <p>India's largest marketplace for silage supply</p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200" alt="Product">
+      <h3>Silage Bag</h3>
+      <p>₹500</p>
+    </div>
+
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200" alt="Product">
+      <h3>Silage Machine</h3>
+      <p>₹25,000</p>
+    </div>
+
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200" alt="Product">
+      <h3>Silage Culture</h3>
+      <p>₹1,200</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>Contact us: +91 8888970178</p>
+    <p>&copy; 2025 YourBrand. All rights reserved.</p>
+  </footer>
+</body>
+</html>
